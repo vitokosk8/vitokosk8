@@ -1,7 +1,7 @@
 # Hi, I'm Victor 👋
 
 <p align="center">
-  <a href="https://ea8djl.com"><img src="https://img.shields.io/badge/ea8djl.com-111111?style=for-the-badge&logo=hugo&logoColor=white" alt="ea8djl.com"></a>
+  <a href="https://ea8djl.com"><img src="https://img.shields.io/badge/ea8djl.com-111111?style=for-the-badge" alt="ea8djl.com"></a>
   <a href="https://www.linkedin.com/in/victorbguerra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://lo0.es"><img src="https://img.shields.io/badge/lo0.es-333333?style=for-the-badge" alt="lo0.es"></a>
   <a href="https://stat.ripe.net/AS209235"><img src="https://img.shields.io/badge/AS209235-RIPEstat-2C5F8A?style=for-the-badge" alt="AS209235"></a>
