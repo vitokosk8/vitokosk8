@@ -52,7 +52,7 @@
 ## 🌍 Internet community & governance
 
 - Member of the [**MANRS Steering Committee**](https://manrs.org/about/governance/steering-committee/steering-committee-members/), contributing to global routing security best practices and policy alignment
-- Elected to the [**RIPE NCC Arbiter Panel**](https://www.ripe.net/about-us/news/general-meeting-october-2026-results/) at the RIPE NCC General Meeting, October 2026
+- Elected to the [**RIPE NCC Arbiter Panel**]([https://www.ripe.net/about-us/news/general-meeting-october-2026-results/](https://www.ripe.net/about-us/legal/arbitration/list-of-arbiters/#victor-bolanos-guerra) at the RIPE NCC General Meeting, October 2026
 - Active participant in the **RIPE NCC** community, including the [RIPE Charging Scheme Task Force (2024)](https://www.ripe.net/membership/mail/member-and-community-consultations/charging-scheme-task-force-2024/)
 - [**Internet Society Fellowship 2025**](https://www.internetsociety.org/fellowships/community/2025-fellows/) selected fellow
 - Participant in **ESNOG** and other international networking communities, fostering knowledge exchange among network operators
