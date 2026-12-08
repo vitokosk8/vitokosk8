@@ -1,4 +1,7 @@
-# Hi, I'm Victor 👋
+
+$ whoami
+Victor Bolaños Guerra
+
 
 <p align="center">
   <a href="https://ea8djl.com"><img src="https://img.shields.io/badge/ea8djl.com-111111?style=for-the-badge" alt="ea8djl.com"></a>
